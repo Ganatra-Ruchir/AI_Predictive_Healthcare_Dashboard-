@@ -17,5 +17,7 @@
         }
       ]
     }
-  ]
+  ],
+  "buildCommand": "mkdir -p site-output && cp index.html legal.html site-output/",
+  "outputDirectory": "site-output"
 }
