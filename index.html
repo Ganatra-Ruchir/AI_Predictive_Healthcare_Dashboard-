@@ -350,6 +350,23 @@
   .crowd-row{display:flex; gap:24px; flex-wrap:wrap; margin-top:16px;}
   .more-detail{margin-top:16px; font-family:var(--mono); font-size:0.66rem; text-transform:uppercase; letter-spacing:0.05em; color:var(--fg-faint); display:flex; align-items:center; gap:8px;}
   .more-detail::before, .more-detail::after{content:""; height:1px; background:var(--hair); flex:1;}
+
+  .hero{padding:24px 0 20px}
+  .hero-meta{margin:0 0 6px}
+  .hero .hero-h1{font:600 clamp(2rem,4vw,3.9rem)/1.07 Georgia,serif;text-transform:none;letter-spacing:-.035em;margin:0}
+  .hero-bottom{display:block;margin:10px 0 0}
+  .hero-cta{margin-top:12px}
+  .hero .study{margin:16px 0 0;padding:16px;max-width:none}
+  .band{padding:clamp(22px,3vw,42px) 0}
+  .sec-head{gap:10px;margin-bottom:8px}
+  .sec-head h2{text-transform:none;letter-spacing:normal}
+  .dek,.body-copy,.plain{margin-top:8px}
+  .grid2,.score-grid{gap:12px;margin-top:16px}
+  .card{padding:18px}
+  @media(min-width:900px){
+    .hero .shell{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);grid-template-rows:auto auto 1fr;column-gap:clamp(24px,4vw,56px)}
+    .hero .study{grid-column:2;grid-row:1/4;margin:0}
+  }
 </style>
 
 <a class="skip" href="#story" style="position:absolute; left:-999px;">Skip to content</a>
@@ -422,18 +439,18 @@
 <section class="hero" id="hero">
   <div class="hero-glow" aria-hidden="true"></div>
   <div class="shell">
-    <div class="hero-meta">Wearable health studies</div>
-    <h1 class="hero-h1">What can a smartwatch detect?</h1>
-    <article class="study"><div><small>EQUAL study · Groups chosen by chance</small><h2>Can a watch spot an irregular heartbeat?</h2></div><dl><dt>Who took part?</dt><dd>437 adults with a higher risk of stroke</dd><dt>For how long?</dt><dd>6 months</dd><dt>What was found?</dt><dd>Doctors found more cases of atrial fibrillation (AFib), an irregular rhythm in the upper chambers of the heart. The study did not establish whether screening prevents strokes.</dd></dl><figure class="detection"><figcaption><strong>7.3 more diagnoses per 100 participants</strong><br>People newly diagnosed with AFib over six months</figcaption><p>Smartwatch screening <b>21 of 219 (9.6%)</b></p><div aria-hidden="true"><i style="width:96.0%"></i></div><p>Usual care <b>5 of 218 (2.3%)</b></p><div aria-hidden="true"><i style="width:23.0%"></i></div><small>Scale: 0–10% of each randomized group</small></figure><a href="https://pubmed.ncbi.nlm.nih.gov/41569211/">EQUAL randomized trial · JACC, April 2026 ↗</a></article><div class="hero-bottom">
-      <div class="hero-para" data-hero>
+    <div class="hero-meta">Clinical research dashboard</div>
+    <h1 class="hero-h1">What can wearable devices tell us about our health?</h1>
+    <div class="hero-bottom">
+      <div class="hero-para">
         <p class="lede">Explore what clinical trials measure, which populations they study, and where evidence is still limited.</p>
       </div>
-      <div class="hero-cta" data-hero>
-        <a class="btn solid" href="#story"><span>Start the story</span></a>
-        <a class="btn" href="#evidence"><span>Jump to the data</span></a>
+      <div class="hero-cta">
+        <a class="btn solid" href="#story"><span>Explore health topics</span></a>
+        <a class="btn" href="#evidence"><span>View study results</span></a>
       </div>
     </div>
-  </div>
+  <article class="study"><div><small>EQUAL study · Groups chosen by chance</small><h2>Can a watch spot an irregular heartbeat?</h2></div><dl><dt>Who took part?</dt><dd>437 adults with a higher risk of stroke</dd><dt>For how long?</dt><dd>6 months</dd><dt>What was found?</dt><dd>Doctors found more cases of atrial fibrillation (AFib), an irregular rhythm in the upper chambers of the heart. The study did not establish whether screening prevents strokes.</dd></dl><figure class="detection"><figcaption><strong>7.3 more diagnoses per 100 participants</strong><br>People newly diagnosed with AFib over six months</figcaption><p>Smartwatch screening <b>21 of 219 (9.6%)</b></p><div aria-hidden="true"><i style="width:96.0%"></i></div><p>Usual care <b>5 of 218 (2.3%)</b></p><div aria-hidden="true"><i style="width:23.0%"></i></div><small>Scale: 0–10% of each randomized group</small></figure><a href="https://pubmed.ncbi.nlm.nih.gov/41569211/">EQUAL randomized trial · JACC, April 2026 ↗</a></article></div>
 </section>
 
 <div class="ticker" id="ticker" aria-hidden="true">
