@@ -436,7 +436,17 @@
 <main id="top">
 <div id="topSentinel" aria-hidden="true" style="position:absolute; top:0; width:1px; height:1px;"></div>
 
-<section class="hero" id="hero">
+<style>
+:root{--policy-accent:#246a70;--policy-line:#dce4df;--policy-muted:#52666b}
+.policy-panel{margin:12px 0 16px;padding:clamp(14px,1.6vw,24px);background:#fff;color:#172b32;border:1px solid var(--policy-line);border-radius:14px;min-width:0}
+.policy-panel h2{font:700 clamp(19px,2vw,26px)/1.25 system-ui,sans-serif;color:#172b32;margin:0 0 8px;letter-spacing:-.025em}.policy-panel h3{font:700 15px/1.4 system-ui,sans-serif;margin:0 0 8px;color:#172b32}.policy-panel p{font:14px/1.5 system-ui,sans-serif;margin:6px 0 12px;color:var(--policy-muted)}
+.policy-panel a{color:#246a70;text-decoration:underline}.policy-panel .policy-label{font:700 11px/1.4 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#246a70;margin-bottom:8px}
+.policy-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.policy-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:10px 0 14px}.policy-kpi{padding:12px;background:#f4f7f5;border:1px solid var(--policy-line);border-radius:9px;min-width:0}.policy-kpi b{display:block;font:700 clamp(20px,2.5vw,32px)/1.15 system-ui,sans-serif;letter-spacing:-.04em;color:#172b32;font-variant-numeric:tabular-nums}.policy-kpi span{display:block;font:12px/1.4 system-ui,sans-serif;color:var(--policy-muted);margin-top:4px}
+.policy-panel .policy-controls{display:flex;flex-wrap:wrap;gap:9px;align-items:end;margin:10px 0}.policy-controls label{display:grid;gap:4px;flex:1;min-width:130px;font:600 12px/1.4 system-ui,sans-serif;color:#43545a}.policy-panel button,.policy-panel select,.policy-panel input{font:14px/1.4 system-ui,sans-serif;border:1px solid #b9c9c5;border-radius:8px;padding:9px 11px;background:white;color:#172b32;min-width:0;max-width:100%}.policy-panel button{cursor:pointer;font-weight:650}.policy-panel button:hover{border-color:#246a70;background:#edf3ef}.policy-panel :is(button,a,input,select):focus-visible{outline:3px solid #b67a39;outline-offset:2px}
+.policy-table{overflow:auto;max-height:460px;border:1px solid var(--policy-line);border-radius:8px}.policy-table table{width:100%;border-collapse:collapse;font:13px/1.4 system-ui,sans-serif;white-space:nowrap;color:#172b32}.policy-table th,.policy-table td{padding:8px 10px;border-bottom:1px solid var(--policy-line);text-align:right;font-variant-numeric:tabular-nums}.policy-table th:first-child,.policy-table td:first-child{text-align:left}.policy-table thead th{position:sticky;top:0;background:#edf3ef;z-index:1;color:#43545a}.policy-table tbody tr:hover{background:#f4f7f5}.policy-note{padding:10px 12px;border-left:3px solid #246a70;background:#edf3ef;border-radius:0 6px 6px 0;font-size:13px;color:#43545a}.policy-source{font-size:12px!important;margin:12px 0 0!important}.policy-bars{display:grid;gap:8px;margin:10px 0}.policy-bar{display:grid;grid-template-columns:minmax(95px,30%) minmax(0,1fr) 82px;gap:7px;align-items:center;font-size:12px;color:#172b32}.policy-track{height:13px;background:#e6eeea;border-radius:4px;overflow:hidden}.policy-track i{display:block;height:100%;background:#246a70;border-radius:4px}.policy-bar strong{text-align:right;font-variant-numeric:tabular-nums;font-size:12px}.policy-links{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0;font-size:13px}
+@media(max-width:720px){.policy-grid{grid-template-columns:1fr}.policy-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.policy-panel{padding:12px}.policy-bar{grid-template-columns:minmax(80px,32%) minmax(0,1fr) 70px}}
+@media print{.policy-panel{break-inside:avoid}.policy-panel button,.policy-panel input,.policy-panel select{display:none}.policy-table{overflow:visible;max-height:none}}
+</style><style>:root{--disp:Georgia,serif;--head:system-ui,sans-serif;--sans:system-ui,sans-serif;--mono:system-ui,sans-serif}.shell{max-width:none;padding:0 clamp(12px,1.5vw,26px)}.topbar{padding:10px clamp(12px,1.5vw,26px)}.hero{padding:24px 0 12px!important}.hero .hero-h1{font-size:clamp(31px,4vw,58px)!important}.hero-bottom{margin-top:10px!important}.study{max-width:none!important;padding:16px!important;margin-top:14px}.hero-glow,#rail{display:none!important}.band{padding:24px 0!important}.sec-head{margin-bottom:12px!important}.hero-meta{margin-bottom:8px!important}#loader{display:none!important}.topbar.stuck{backdrop-filter:none}@media print{#rail,#topbar,#overlay,#prog{display:none!important}.band{break-inside:auto}}</style><section class="hero" id="hero">
   <div class="hero-glow" aria-hidden="true"></div>
   <div class="shell">
     <div class="hero-meta">Clinical research dashboard</div>
@@ -450,7 +460,7 @@
         <a class="btn" href="#evidence"><span>View study results</span></a>
       </div>
     </div>
-  <article class="study"><div><small>EQUAL study · Groups chosen by chance</small><h2>Can a watch spot an irregular heartbeat?</h2></div><dl><dt>Who took part?</dt><dd>437 adults with a higher risk of stroke</dd><dt>For how long?</dt><dd>6 months</dd><dt>What was found?</dt><dd>Doctors found more cases of atrial fibrillation (AFib), an irregular rhythm in the upper chambers of the heart. The study did not establish whether screening prevents strokes.</dd></dl><figure class="detection"><figcaption><strong>7.3 more diagnoses per 100 participants</strong><br>People newly diagnosed with AFib over six months</figcaption><p>Smartwatch screening <b>21 of 219 (9.6%)</b></p><div aria-hidden="true"><i style="width:96.0%"></i></div><p>Usual care <b>5 of 218 (2.3%)</b></p><div aria-hidden="true"><i style="width:23.0%"></i></div><small>Scale: 0–10% of each randomized group</small></figure><a href="https://pubmed.ncbi.nlm.nih.gov/41569211/">EQUAL randomized trial · JACC, April 2026 ↗</a></article></div>
+  <article class="study"><div><small>EQUAL study · Randomized controlled trial</small><h2>Can a watch spot an irregular heartbeat?</h2></div><dl><dt>Who took part?</dt><dd>437 adults with a higher risk of stroke</dd><dt>For how long?</dt><dd>6 months</dd><dt>What was found?</dt><dd>Doctors found more cases of atrial fibrillation (AFib), an irregular rhythm in the upper chambers of the heart. The study did not establish whether screening prevents strokes.</dd></dl><figure class="detection"><figcaption><strong>7.3 more diagnoses per 100 participants</strong><br>People newly diagnosed with AFib over six months</figcaption><p>Smartwatch screening <b>21 of 219 (9.6%)</b></p><div aria-hidden="true"><i style="width:96.0%"></i></div><p>Usual care <b>5 of 218 (2.3%)</b></p><div aria-hidden="true"><i style="width:23.0%"></i></div><small>Scale: 0–10% of each randomized group</small></figure><a href="https://pubmed.ncbi.nlm.nih.gov/41569211/">EQUAL randomized trial · JACC, April 2026 ↗</a></article></div>
 </section>
 
 <div class="ticker" id="ticker" aria-hidden="true">
@@ -462,7 +472,7 @@
     <span class="tk"><b>5.2%</b>FL studies real-world, Teo 2024</span><span class="tk-sep">✳</span>
     <span class="tk"><b>12.08%</b>Digital twins meeting NASEM criteria</span><span class="tk-sep">✳</span>
     <span class="tk"><b>9</b>participants in a "100% accurate" PD study</span><span class="tk-sep">✳</span>
-    <span class="tk"><b>8</b>real clinical trials recruiting right now</span><span class="tk-sep">✳</span>
+    <span class="tk"><b>8</b>clinical trials listed in the review</span><span class="tk-sep">✳</span>
     <span class="tk"><b>0</b>of 35 recent studies confirmed to use fresh 2025–26 patient data</span><span class="tk-sep">✳</span>
   </div>
 </div>
@@ -472,14 +482,14 @@
     <a class="prow" data-peek="The structured evidence review this whole dashboard visualizes — every citation, verified and traceable." href="https://doi.org/10.5281/zenodo.20999254" target="_blank" rel="noopener">
       <span class="pi">📄</span>
       <span class="pt">Read the full paper: AI in Predictive Healthcare</span>
-      <span class="pcat">Peer-reviewable preprint</span>
+      <span class="pcat">Independent preprint · not peer reviewed</span>
       <span class="pmeta">Zenodo · open access ↗</span>
     </a>
   </div>
 </div>
 <div id="peek"><div class="pk-cat">Independent research</div><div class="pk-x"></div><div class="pk-m">Open on Zenodo ↗</div></div>
 
-<section class="band" id="story">
+<div class="shell"><section class="policy-panel" id="evidence-brief"><div class="policy-label">Evidence brief · verified randomized trial</div><h2>Wearable screening: what the evidence supports</h2><div class="policy-kpis"><div class="policy-kpi"><b>437</b><span>Randomized participants</span></div><div class="policy-kpi"><b>6 months</b><span>Screening follow-up</span></div><div class="policy-kpi"><b>+7.3 pp</b><span>AF detection risk difference</span></div><div class="policy-kpi"><b>2.9–11.7</b><span>95% CI · percentage points</span></div></div><div class="policy-grid"><div><h3>Effect estimate with uncertainty</h3><svg viewBox="0 0 360 100" width="100%" role="img" aria-label="Risk difference 7.3 percentage points, 95% confidence interval from 2.9 to 11.7; zero reference"><line x1="24" x2="336" y1="58" y2="58" stroke="#b9c9c5"/><line x1="24" x2="24" y1="15" y2="65" stroke="#53696d" stroke-dasharray="4 4"/><line x1="88.6" x2="284.7" y1="39" y2="39" stroke="#246a70" stroke-width="4"/><circle cx="186.7" cy="39" r="6" fill="#246a70"/><g font-size="11" fill="#43545a" text-anchor="middle"><text x="24" y="76">0</text><text x="113.1" y="76">4</text><text x="202.3" y="76">8</text><text x="291.4" y="76">12</text><text x="336" y="76">14</text><text x="180" y="95">Risk difference (percentage points)</text><text x="186.7" y="24">+7.3</text></g></svg><p>21/219 vs 5/218 newly detected AF cases. Recruitment: Nov 2022–Dec 2023; publication: 2026.</p></div><div><h3>Public-health decision questions</h3><p><b>Supported:</b> increased AF detection among older adults at elevated stroke risk.</p><p><b>Not established:</b> reduced strokes, mortality, cost-effectiveness or performance in general-population screening.</p><p><b>Before implementation:</b> evaluate confirmatory testing, false alerts, consent, referral capacity, equitable access and follow-up outcomes.</p></div></div><p class="policy-source"><a href="https://pubmed.ncbi.nlm.nih.gov/41569211/">EQUAL randomized trial, JACC 2026 · PMID 41569211</a> · <a href="https://clinicaltrials.gov/study/NCT05686330">Trial registry</a></p><div class="policy-controls"><label>Explore research by topic<select id="policy-topic"><option value="">Choose an evidence chapter</option><option value="af">Heart rhythm</option><option value="diabetes">Diabetes</option><option value="movement">Movement disorders</option><option value="mind">Cognition</option><option value="seizures">Seizures</option><option value="sleep">Sleep</option><option value="mood">Mental health</option><option value="breathing">Respiratory health</option><option value="frailty">Frailty</option><option value="equity">Equity</option><option value="regulation">Regulation</option><option value="trials">Clinical trials</option><option value="evidence">References</option></select></label><button type="button" id="policy-evidence-export">Download trial evidence</button><button type="button" id="policy-print">Print research</button></div><p class="policy-note">Independent research synthesis, not a medical device, clinical recommendation or government-endorsed tool. The trial studied elevated-risk adults, not all age groups.</p></section></div><section class="band" id="story">
   <div class="shell">
     <div class="howto" data-rv>
       <span class="ic">👀</span>
@@ -1196,7 +1206,7 @@
       <span>Dashboard rebuilt Sep 2026</span>
     </div>
   </div>
-</footer>
+<p style="margin:12px 0;font:12px/1.5 system-ui,sans-serif;color:inherit">Independent public-interest research by Ruchir Ganatra. Not commissioned, affiliated with, or endorsed by any government agency.</p></footer>
 
 <script>
 (function(){
@@ -1299,7 +1309,7 @@
   }
   (function(){
     var l = $('#loader'); if(!l){ boot(); return; }
-    document.body.style.overflow = 'hidden';
+    document.body.style.overflow = '';
     if(RM){ setTimeout(boot, 200); return; }
     var spans = $$('#greet span'), gi = 0;
     var cycle = setInterval(function(){ spans[gi].classList.remove('on'); gi = (gi+1)%spans.length; spans[gi].classList.add('on'); }, 300);
@@ -1376,3 +1386,4 @@
 
 })();
 </script>
+<script>(function(){const $p=id=>document.getElementById(id);const ep=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function savePolicy(name,rows){const csv=rows.map(r=>r.map(v=>v==null?'':'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');const u=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'})),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000);}$p('policy-topic').addEventListener('change',e=>{const el=document.getElementById(e.target.value);if(el)el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});$p('policy-print').addEventListener('click',()=>window.print());$p('policy-evidence-export').addEventListener('click',()=>savePolicy('equal-trial-evidence.csv',[['Study','Publication','Recruitment','Group','Participants','New AF diagnoses','Risk difference pp','95% CI low pp','95% CI high pp','Source'],['EQUAL',2026,'Nov 2022–Dec 2023','Smartwatch',219,21,7.3,2.9,11.7,'https://pubmed.ncbi.nlm.nih.gov/41569211/'],['EQUAL',2026,'Nov 2022–Dec 2023','Usual care',218,5,7.3,2.9,11.7,'https://pubmed.ncbi.nlm.nih.gov/41569211/']]));})();</script>
